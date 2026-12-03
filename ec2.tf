@@ -17,7 +17,7 @@ data "aws_ami" "ubuntu" {
 
 resource "aws_instance" "mysec2" {
   ami           = data.aws_ami.ubuntu.id
-  instance_type = "t3.micro
+  instance_type = "t3.micro"
 
   tags = {
     Name = "Helloworld"
